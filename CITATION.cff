@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "These codes accompany the book below; if you use them, please cite the book."
+title: "SysBioBook-codes"
+type: software
+abstract: "Companion codes for the book An Introduction to Computational Systems Biology: Systems-Level Modelling of Cellular Networks."
+authors:
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/SysBioBook-codes"
+url: "https://ramanlab.github.io/software/sysbio-book-code/"
+license: MIT
+preferred-citation:
+  type: book
+  title: "An Introduction to Computational Systems Biology: Systems-Level Modelling of Cellular Networks"
+  authors:
+    - given-names: "Karthik"
+      family-names: "Raman"
+  publisher:
+    name: "CRC Press"
+  year: 2021
+  isbn: "9781138597327"
